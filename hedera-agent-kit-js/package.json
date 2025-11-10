@@ -1,0 +1,41 @@
+{
+  "name": "hedera-agent-kit",
+  "version": "1.0.0",
+  "description": "![npm version](https://badgen.net/npm/v/hedera-agent-kit) ![license](https://badgen.net/github/license/hedera-dev/hedera-agent-kit) ![build](https://badgen.net/github/checks/hedera-dev/hedera-agent-kit)",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "start": "tsx index.ts",
+    "dev": "tsx watch index.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hashgraph/hedera-agent-kit-js.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/hashgraph/hedera-agent-kit-js/issues"
+  },
+  "homepage": "https://github.com/hashgraph/hedera-agent-kit-js#readme",
+  "dependencies": {
+    "@hashgraph/sdk": "^2.68.0",
+    "@langchain/core": "^0.3.77",
+    "@langchain/google-genai": "^0.2.18",
+    "@langchain/mcp-adapters": "^0.6.0",
+    "dotenv": "^17.2.2",
+    "hedera-agent-kit": "file:./typescript",
+    "langchain": "^0.3.34",
+    "prompts": "^2.4.2"
+  },
+  "devDependencies": {
+    "@types/prompts": "^2.4.9",
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3"
+  }
+}
